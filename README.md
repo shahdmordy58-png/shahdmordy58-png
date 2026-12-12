@@ -15,6 +15,9 @@ messy CSV that needs to be made usable first.
   A multi-layer perceptron that predicts a book's average rating from its
   author's track record and popularity, with an ablation showing where the
   signal actually comes from. *Python, scikit-learn.*
+- **[ga-optimization](https://github.com/shahdmordy58-png/ga-optimization)**
+  A genetic algorithm that minimises x² + y², with selection, midpoint
+  crossover, mutation and a convergence plot. *Python.*
 - **[titanic-pandas](https://github.com/shahdmordy58-png/titanic-pandas)**
   Cleaning, transforming and analysing the Titanic dataset: missing values,
   duplicates, dtypes, then four questions about survival. *pandas.*
