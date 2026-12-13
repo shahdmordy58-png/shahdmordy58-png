@@ -5,6 +5,10 @@ vision and data analysis, mostly in Python: cleaning a dataset until it makes
 sense, training a model, and checking that it actually learned something. I also
 write, and I've contributed short pieces to a few collected books.
 
+## Portfolio
+
+**[shahdmordy58-png.github.io](https://shahdmordy58-png.github.io/)**, the projects with a bit more context, and how to reach me.
+
 ## Projects
 
 - **[fuzzy-book-recommender](https://github.com/shahdmordy58-png/fuzzy-book-recommender)**
