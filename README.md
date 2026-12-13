@@ -1,9 +1,9 @@
 # Shahd Mordy
 
-AI student at Innovation University, Egypt. I like systems that take something
-vague and turn it into a decision: a fuzzy system that scores a book for a
-reader, a network that guesses a book's rating before anyone has rated it, or a
-messy CSV that needs to be made usable first.
+AI student at Innovation University, Egypt. I work on machine learning, computer
+vision and data analysis, mostly in Python: cleaning a dataset until it makes
+sense, training a model, and checking that it actually learned something. I also
+write, and I've contributed short pieces to a few collected books.
 
 ## Projects
 
